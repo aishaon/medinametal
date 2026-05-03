@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" class="lang-en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Medina Metal Workshop | Frequently Asked Questions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-slate-900">
+    <!-- Top Bar -->
+    <div class="bg-slate-900 text-white py-2 px-4 text-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <a href="tel:+8801712345678" class="hover:text-amber-400 transition-colors flex items-center gap-1">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg>
+                    <span data-en="+880 1712 345 678" data-bn="+880 1712 345 678">+880 1712 345 678</span>
+                </a>
+            </div>
+            <button id="lang-toggle" class="px-3 py-1 bg-amber-500 text-slate-900 rounded font-semibold text-xs hover:bg-amber-400 transition-colors">
+                <span data-en="বাংলা" data-bn="EN">বাংলা</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-600 rounded-xl flex items-center justify-center shadow-lg">
+                        <span class="text-white font-black text-2xl">M</span>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-black text-slate-900 leading-none" data-en="MEDINA METAL" data-bn="মেদিনা মেটাল">MEDINA METAL</h1>
+                        <p class="text-xs text-slate-500 font-medium tracking-wider" data-en="WORKSHOP & FABRICATION" data-bn="ওয়ার্কশপ ও ফ্যাব্রিকেশন">WORKSHOP & FABRICATION</p>
+                    </div>
+                </a>
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="index.html" class="nav-link" data-en="Home" data-bn="হোম">Home</a>
+                    <a href="services.html" class="nav-link" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+                    <a href="portfolio.html" class="nav-link" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a>
+                    <a href="testimonials.html" class="nav-link" data-en="Reviews" data-bn="রিভিউ">Reviews</a>
+                    <a href="about.html" class="nav-link" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
+                    <a href="faq.html" class="nav-link active" data-en="FAQ" data-bn="জিজ্ঞাসা">FAQ</a>
+                    <a href="contact.html" class="nav-link" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+                    <a href="quote.html" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-3 rounded-lg font-bold transition-colors" data-en="Get Quote" data-bn="কোট পান">Get Quote</a>
+                </nav>
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-900">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4">
+            <nav class="flex flex-col gap-3">
+                <a href="index.html" class="py-2 font-semibold text-slate-700" data-en="Home" data-bn="হোম">Home</a>
+                <a href="services.html" class="py-2 font-semibold text-slate-700" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+                <a href="portfolio.html" class="py-2 font-semibold text-slate-700" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a>
+                <a href="testimonials.html" class="py-2 font-semibold text-slate-700" data-en="Reviews" data-bn="রিভিউ">Reviews</a>
+                <a href="about.html" class="py-2 font-semibold text-slate-700" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
+                <a href="faq.html" class="py-2 font-semibold text-amber-600" data-en="FAQ" data-bn="জিজ্ঞাসা">FAQ</a>
+                <a href="contact.html" class="py-2 font-semibold text-slate-700" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+                <a href="quote.html" class="bg-amber-500 text-white text-center py-3 rounded-lg font-bold mt-2" data-en="Get Free Quote" data-bn="ফ্রি কোট পান">Get Free Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-4" data-en="Frequently Asked Questions" data-bn="প্রায়ই জিজাসিত প্রশ্ন">Frequently Asked Questions</h1>
+            <p class="text-xl text-slate-300 max-w-2xl mx-auto" data-en="Find answers to common questions about our services" data-bn="আমাদের সেবা সম্পর্কিত সাধারণ প্রশ্নের উত্তর খুঁজুন">Find answers to common questions about our services</p>
+        </div>
+    </section>
+
+    <main class="py-20">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <!-- FAQ Accordion -->
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="What services do you offer?" data-bn="আপনারা কী কী সেবা প্রদান করেন?">What services do you offer?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="We offer a comprehensive range of metal fabrication services including Grill & Gate, Steel Furniture, Rolling Shutter, Stair Railings, Custom Fabrication, and Agricultural Tools manufacturing." data-bn="আমরা মেটাল ফ্যাব্রিকেশনের ব্যাপক পরিসর সেবা প্রদান করি যার মধ্যে রয়েছে গ্রিল ও গেট, স্টিল ফার্নিচার, রোলিং শাটার, সিঁড়ির রেলিং, কাস্টম ফ্যাব্রিকেশন এবং কৃষি সরঞ্জাম উত্পাদন।">We offer a comprehensive range of metal fabrication services including Grill & Gate, Steel Furniture, Rolling Shutter, Stair Railings, Custom Fabrication, and Agricultural Tools manufacturing.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="How long does a typical project take?" data-bn="একটি সাধারণ প্রকল্প কতক্ষণ সময় নেয়?">How long does a typical project take?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="Project timelines vary based on complexity. Simple grill work may take 2-3 days, while custom fabrication projects can take 1-2 weeks. We always provide a clear timeline before starting work." data-bn="প্রকল্পের সময়রেখা জটিলতার উপর নির্ভর করে পরিবর্তিত হয়। সাধারণ গ্রিলের কাজে ২-৩ দিন সময় লাগতে পারে, যেখানে কাস্টম ফ্যাব্রিকেশন প্রকল্পে ১-২ সপ্তাহ সময় লাগতে পারে। কাজ শুরু করার আগে আমরা সর্বদা একটি স্পষ্ট সময়রেখা প্রদান করি।">Project timelines vary based on complexity. Simple grill work may take 2-3 days, while custom fabrication projects can take 1-2 weeks. We always provide a clear timeline before starting work.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="Do you provide warranty on your work?" data-bn="আপনারা কাজের উপর ওয়ারেন্টি প্রদান করেন?">Do you provide warranty on your work?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="Yes, we provide warranty on all our fabrication work. The warranty period varies by service type but typically ranges from 6 months to 2 years for structural work." data-bn="হ্যাঁ, আমরা আমাদের সব ফ্যাব্রিকেশন কাজের উপর ওয়ারেন্টি প্রদান করি। ওয়ারেন্টির সময়কাল সেবা ধরণ অনুযায়ী পরিবর্তিত হয় কিন্তু সাধারণত স্ট্রাকচারাল কাজের জন্য ৬ মাস থেকে ২ বছর পর্যন্ত হয়।">Yes, we provide warranty on all our fabrication work. The warranty period varies by service type but typically ranges from 6 months to 2 years for structural work.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="Can I get a free quote?" data-bn="আমি কি ফ্রি কোট পেতে পারি?">Can I get a free quote?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="Absolutely! We provide free quotes for all our services. You can request a quote through our website, via WhatsApp, or by calling us directly. Most quotes are delivered within 24 hours." data-bn="অবশ্যই! আমরা আমাদের সব সেবার জন্য ফ্রি কোট প্রদান করি। আপনি আমাদের ওয়েবসাইটের মাধ্যমে, হোয়াটসঅ্যাপের মাধ্যমে, বা সরাসরি আমাদের কল করে কোট অনুরোধ করতে পারেন। বেশিরভাগ কোট ২৪ ঘণ্টার মধ্যে দেওয়া হয়।">Absolutely! We provide free quotes for all our services. You can request a quote through our website, via WhatsApp, or by calling us directly. Most quotes are delivered within 24 hours.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="Do you offer installation services?" data-bn="আপনারা কি ইনস্টলেশন সেবা প্রদান করেন?">Do you offer installation services?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="Yes, we provide complete installation services for all our products. Our skilled team ensures proper installation with attention to safety standards and your satisfaction." data-bn="হ্যাঁ, আমরা আমাদের সব পণ্যের জন্য সম্পূর্ণ ইনস্টলেশন সেবা প্রদান করি। আমাদের দক্ষ দল নিরাপত্তা মান এবং আপনার সন্তুষ্টির প্রতি মনোযোগ দিয়ে সঠিক ইনস্টলেশন নিশ্চিত করে।">Yes, we provide complete installation services for all our products. Our skilled team ensures proper installation with attention to safety standards and your satisfaction.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="What areas do you serve?" data-bn="আপনারা কী কী এলাকায় সেবা প্রদান করেন?">What areas do you serve?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="We are based in Rangpur and serve the entire Rangpur division including surrounding areas. For larger projects, we also take on work across Bangladesh." data-bn="আমরা রংপুরে অবস্থিত এবং রংপুর বিভাগের পুরো এলাকা সহ আশেপাশের এলাকায় সেবা প্রদান করি। বড় প্রকল্পের জন্য, আমরা সমগ্র বাংলাদেশ জুড়ে কাজ নিই।">We are based in Rangpur and serve the entire Rangpur division including surrounding areas. For larger projects, we also take on work across Bangladesh.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 7 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="What materials do you use?" data-bn="আপনারা কী উপকরণ ব্যবহার করেন?">What materials do you use?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="We use high-grade mild steel, stainless steel, aluminum, and iron depending on the project requirements. All materials are sourced from trusted suppliers to ensure durability and quality." data-bn="আমরা প্রকল্পের প্রয়োজনীয়তা অনুযায়ী উচ্চমানের মাইল্ড স্টিল, স্টেইনলেস স্টিল, অ্যালুমিনিয়াম এবং লোহা ব্যবহার করি। সমস্ত উপকরণ স্থায়িত্ব এবং মান নিশ্চিত করতে বিশ্বস্ত সরবরাহকারীদের থেকে সংগ্রহ করা হয়।">We use high-grade mild steel, stainless steel, aluminum, and iron depending on the project requirements.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 8 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="Can I bring my own design?" data-bn="আমি কি নিজের ডিজাইন আনতে পারি?">Can I bring my own design?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="Absolutely! You can bring your own design, sketch, or reference image. Our team will work with you to refine it and ensure it's feasible for fabrication while meeting your vision." data-bn="অবশ্যই! আপনি নিজের ডিজাইন, স্কেচ বা রেফারেন্স ছবি আনতে পারেন। আমাদের দল আপনার সাথে কাজ করে এটি পরিমার্জন করবে এবং আপনার ভিশন পূরণ করবে।">You can bring your own design, sketch, or reference image. Our team will work with you to refine it.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 9 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="What payment methods do you accept?" data-bn="আপনারা কী কী পেমেন্ট পদ্ধতি গ্রহণ করেন?">What payment methods do you accept?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="We accept cash, bKash, Nagad, bank transfer, and direct payment at our workshop. Typically, 50% advance payment is required before work begins, with the balance due upon completion." data-bn="আমরা নগদ, বিকাশ, নগদ, ব্যাংক ট্রান্সফার এবং আমাদের ওয়ার্কশপে সরাসরি পেমেন্ট গ্রহণ করি। সাধারণত, কাজ শুরু করার আগে ৫০% অগ্রিম পেমেন্ট প্রয়োজন।">We accept cash, bKash, Nagad, bank transfer, and direct payment at our workshop.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 10 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="Do you offer repair services?" data-bn="আপনারা কি মেরামত সেবা প্রদান করেন?">Do you offer repair services?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="Yes, we repair and refurbish existing metal works including gates, grills, shutters, and furniture. Contact us with photos of the damaged item for a quick assessment." data-bn="হ্যাঁ, আমরা বিদ্যমান মেটাল কাজ যেমন গেট, গ্রিল, শাটার এবং ফার্নিচার মেরামত ও পুনরুদ্ধার করি। দ্রুত মূল্যায়নের জন্য ক্ষতিগ্রস্ত আইটেমের ছবি সহ আমাদের সাথে যোগাযোগ করুন।">Yes, we repair and refurbish existing metal works including gates, grills, shutters, and furniture.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 11 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="How can I track my order?" data-bn="আমি কিভাবে আমার অর্ডার ট্র্যাক করতে পারি?">How can I track my order?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="We keep you updated throughout the fabrication process via WhatsApp or phone calls. Feel free to reach out anytime for progress updates on your project." data-bn="আমরা হোয়াটসঅ্যাপ বা ফোন কলের মাধ্যমে ফ্যাব্রিকেশন প্রক্রিয়া জুড়ে আপনাকে আপডেট রাখি। আপনার প্রকল্পের অগ্রগতি সম্পর্কে যেকোনো সময় যোগাযোগ করতে পারেন।">We keep you updated throughout the fabrication process via WhatsApp or phone calls.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 12 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="Do you work on holidays?" data-bn="আপনারা কি ছুটির দিনে কাজ করেন?">Do you work on holidays?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="Our regular working days are Saturday to Thursday. We are closed on Fridays and government holidays. However, for urgent projects, we can arrange weekend work by prior agreement." data-bn="আমাদের নিয়মিত কাজের দিন শনিবার থেকে বৃহস্পতিবার। আমরা শুক্রবার এবং সরকারি ছুটির দিন বন্ধ থাকি। তবে জরুরি প্রকল্পের জন্য, পূর্ব চুক্তির মাধ্যমে সপ্তাহান্তে কাজের ব্যবস্থা করতে পারি।">Our regular working days are Saturday to Thursday. We are closed on Fridays and government holidays.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 13 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="Can you do custom paint or powder coating?" data-bn="আপনারা কি কাস্টম পেইন্ট বা পাউডার কোটিং করতে পারেন?">Can you do custom paint or powder coating?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="Yes, we offer painting and powder coating services in a wide range of colors and finishes. This protects your metal work from rust and gives it a professional, polished look." data-bn="হ্যাঁ, আমরা বিস্তৃত রং এবং ফিনিশে পেইন্টিং এবং পাউডার কোটিং সেবা অফার করি। এটি আপনার মেটাল ওয়ার্ককে মরিচা থেকে রক্ষা করে এবং একটি পেশাদার চেহারা দেয়।">Yes, we offer painting and powder coating services in a wide range of colors and finishes.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 14 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="What is your minimum order quantity?" data-bn="আপনাদের ন্যূনতম অর্ডার পরিমাণ কত?">What is your minimum order quantity?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="There is no minimum order. We handle both single-piece custom projects and bulk orders. Whether you need one gate or 100 agricultural tools, we're ready to help." data-bn="কোনো ন্যূনতম অর্ডার নেই। আমরা একক কাস্টম প্রকল্প এবং বাল্ক অর্ডার উভয়ই পরিচালনা করি। একটি গেট বা ১০০ কৃষি সরঞ্জাম, আমরা সাহায্য করতে প্রস্তুত।">There is no minimum order. We handle both single-piece custom projects and bulk orders.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 15 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full text-left px-8 py-6 flex justify-between items-center hover:bg-slate-100 transition-colors">
+                        <h3 class="font-bold text-lg" data-en="How do I prepare for your visit?" data-bn="আমি কিভাবে আপনার সফরের জন্য প্রস্তুত হব?">How do I prepare for your visit?</h3>
+                        <svg class="w-6 h-6 text-amber-500 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-slate-600" data-en="Simply ensure the work area is accessible and clear any obstacles. If you're installing a gate or grill, make sure the opening is measured and ready. Our team will handle everything else during the site visit." data-bn="শুধু নিশ্চিত করুন যে কাজের এলাকা সহজলভ্য এবং বাধা সরান। গেট বা গ্রিল ইনস্টল করছেন, খোলা জায়গা মাপা এবং প্রস্তুত রাখুন। আমাদের দল সাইট ভিজিটের সময় বাকি সব কিছু পরিচালনা করবে।">Simply ensure the work area is accessible and clear any obstacles.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Still Have Questions -->
+            <div class="mt-16 text-center bg-amber-50 rounded-2xl p-12">
+                <h2 class="text-3xl font-black mb-4" data-en="Still Have Questions?" data-bn="এখনও কী প্রশ্ন আছে?">Still Have Questions?</h2>
+                <p class="text-slate-600 mb-8 max-w-2xl mx-auto" data-en="We're here to help! Contact us directly via phone, WhatsApp, or our contact form." data-bn="আমরা সাহায্য করতে এখানে আছি! ফোন, হোয়াটসঅ্যাপ, বা আমাদের যোগাযোগ ফর্মের মাধ্যমে সরাসরি আমাদের সাথে যোগাযোগ করুন।">We're here to help! Contact us directly via phone, WhatsApp, or our contact form.</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="tel:+8801712345678" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-8 py-3 rounded-lg transition-colors flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg>
+                        <span data-en="Call Now" data-bn="এখন কল করুন">Call Now</span>
+                    </a>
+                    <a href="https://wa.me/8801712345678" target="_blank" class="bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-3 rounded-lg transition-colors flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.97 4.47-9.97 9.97 0 1.76.47 3.45 1.35 4.94L2 22l5.2-1.36c1.43.78 3.05 1.22 4.74 1.22h.01c5.5 0 9.97-4.47 9.97-9.97S17.54 2 12.04 2zm0 1.8c4.42 0 8.17 3.75 8.17 8.17s-3.75 8.17-8.17 8.17c-1.42 0-2.82-.38-4.03-1.1l-2.89.76.77-2.82c-.72-1.1-1.13-2.39-1.13-3.74 0-4.42 3.75-8.17 8.17-8.17h.08zm-2.58 5.12c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm-5.16 3.2c-.89 0-1.74.24-2.47.66l-.5.3-1.82.48.48-1.82.3-.5c-.42-.73-.66-1.58-.66-2.47 0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5zm0 1.8c3.1 0 5.62-2.52 5.62-5.62S15.1 5.58 12 5.58 6.38 8.1 6.38 11c0 1.05.29 2.05.8 2.9l-.5 1.9 1.9-.5c.85.51 1.85.8 2.9.8h.42z"/></svg>
+                        <span data-en="WhatsApp" data-bn="হোয়াটসঅ্যাপ">WhatsApp</span>
+                    </a>
+                    <a href="contact.html" class="bg-slate-900 hover:bg-slate-800 text-white font-bold px-8 py-3 rounded-lg transition-colors" data-en="Contact Page" data-bn="যোগাযোগ পেজ">Contact Page</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white border-t border-slate-800">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-600 rounded-xl flex items-center justify-center">
+                            <span class="text-white font-black text-2xl">M</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-black" data-en="MEDINA METAL" data-bn="মেদিনা মেটাল">MEDINA METAL</h3>
+                        </div>
+                    </div>
+                    <p class="text-slate-400" data-en="Premium metal fabrication services in Rangpur, Bangladesh." data-bn="রংপুর, বাংলাদেশে প্রিমিয়াম মেটাল ফ্যাব্রিকেশন সেবা।">Premium metal fabrication services in Rangpur, Bangladesh.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Quick Links" data-bn="দ্রুত লিংক">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Home" data-bn="হোম">Home</a></li>
+                        <li><a href="services.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Services" data-bn="সেবাসমূহ">Services</a></li>
+                        <li><a href="portfolio.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a></li>
+                        <li><a href="faq.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="FAQ" data-bn="জিজ্ঞাসা">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Contact Info" data-bn="যোগাযোগের তথ্য">Contact Info</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start gap-3"><svg class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg><a href="tel:+8801712345678" class="hover:text-amber-400 transition-colors">+880 1712 345 678</a></li>
+                        <li class="flex items-start gap-3"><svg class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg><span data-en="Rangpur, Bangladesh" data-bn="রংপুর, বাংলাদেশ">Rangpur, Bangladesh</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Get In Touch" data-bn="যোগাযোগ করুন">Get In Touch</h4>
+                    <a href="quote.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-3 rounded-lg transition-colors" data-en="Get Free Quote" data-bn="ফ্রি কোট পান">Get Free Quote</a>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 mt-12 pt-8 text-center text-slate-400 text-sm">
+                <p data-en="&copy; 2026 Medina Metal Workshop. All rights reserved." data-bn="&copy; ২০২৬ মেদিনা মেটাল ওয়ার্কশপ। সর্বস্বত্ব সংরক্ষিত।">&copy; 2026 Medina Metal Workshop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/8801712345678" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-all hover:scale-110">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.97 4.47-9.97 9.97 0 1.76.47 3.45 1.35 4.94L2 22l5.2-1.36c1.43.78 3.05 1.22 4.74 1.22h.01c5.5 0 9.97-4.47 9.97-9.97S17.54 2 12.04 2zm0 1.8c4.42 0 8.17 3.75 8.17 8.17s-3.75 8.17-8.17 8.17c-1.42 0-2.82-.38-4.03-1.1l-2.89.76.77-2.82c-.72-1.1-1.13-2.39-1.13-3.74 0-4.42 3.75-8.17 8.17-8.17h.08zm-2.58 5.12c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm-5.16 3.2c-.89 0-1.74.24-2.47.66l-.5.3-1.82.48.48-1.82.3-.5c-.42-.73-.66-1.58-.66-2.47 0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5zm0 1.8c3.1 0 5.62-2.52 5.62-5.62S15.1 5.58 12 5.58 6.38 8.1 6.38 11c0 1.05.29 2.05.8 2.9l-.5 1.9 1.9-.5c.85.51 1.85.8 2.9.8h.42z"/></svg>
+    </a>
+
+    <a href="tel:+8801712345678" class="fixed bottom-6 left-6 z-50 bg-blue-600 text-white p-4 rounded-full shadow-2xl hover:bg-blue-700 transition-all hover:scale-110 md:hidden">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

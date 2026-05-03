@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" class="lang-en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials - Medina Metal Workshop | Client Reviews</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-slate-900">
+    <!-- Top Bar -->
+    <div class="bg-slate-900 text-white py-2 px-4 text-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <a href="tel:+8801712345678" class="hover:text-amber-400 transition-colors flex items-center gap-1">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg>
+                    <span data-en="+880 1712 345 678" data-bn="+880 1712 345 678">+880 1712 345 678</span>
+                </a>
+            </div>
+            <button id="lang-toggle" class="px-3 py-1 bg-amber-500 text-slate-900 rounded font-semibold text-xs hover:bg-amber-400 transition-colors">
+                <span data-en="বাংলা" data-bn="EN">বাংলা</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-600 rounded-xl flex items-center justify-center shadow-lg">
+                        <span class="text-white font-black text-2xl">M</span>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-black text-slate-900 leading-none" data-en="MEDINA METAL" data-bn="মেদিনা মেটাল">MEDINA METAL</h1>
+                        <p class="text-xs text-slate-500 font-medium tracking-wider" data-en="WORKSHOP & FABRICATION" data-bn="ওয়ার্কশপ ও ফ্যাব্রিকেশন">WORKSHOP & FABRICATION</p>
+                    </div>
+                </a>
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="index.html" class="nav-link" data-en="Home" data-bn="হোম">Home</a>
+                    <a href="services.html" class="nav-link" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+                    <a href="portfolio.html" class="nav-link" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a>
+                    <a href="testimonials.html" class="nav-link active" data-en="Reviews" data-bn="রিভিউ">Reviews</a>
+                    <a href="about.html" class="nav-link" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
+                    <a href="faq.html" class="nav-link" data-en="FAQ" data-bn="জিজ্ঞাসা">FAQ</a>
+                    <a href="contact.html" class="nav-link" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+                    <a href="quote.html" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-3 rounded-lg font-bold transition-colors" data-en="Get Quote" data-bn="কোট পান">Get Quote</a>
+                </nav>
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-900">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4">
+            <nav class="flex flex-col gap-3">
+                <a href="index.html" class="py-2 font-semibold text-slate-700" data-en="Home" data-bn="হোম">Home</a>
+                <a href="services.html" class="py-2 font-semibold text-slate-700" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+                <a href="portfolio.html" class="py-2 font-semibold text-slate-700" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a>
+                <a href="testimonials.html" class="py-2 font-semibold text-amber-600" data-en="Reviews" data-bn="রিভিউ">Reviews</a>
+                <a href="about.html" class="py-2 font-semibold text-slate-700" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
+                <a href="faq.html" class="py-2 font-semibold text-slate-700" data-en="FAQ" data-bn="জিজ্ঞাসা">FAQ</a>
+                <a href="contact.html" class="py-2 font-semibold text-slate-700" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+                <a href="quote.html" class="bg-amber-500 text-white text-center py-3 rounded-lg font-bold mt-2" data-en="Get Free Quote" data-bn="ফ্রি কোট পান">Get Free Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-4" data-en="Client Reviews" data-bn="ক্লায়েন্ট রিভিউ">Client Reviews</h1>
+            <p class="text-xl text-slate-300 max-w-2xl mx-auto" data-en="See what our satisfied customers say about us" data-bn="আমাদের সন্তুষ্ট কাস্টমাররা আমাদের সম্পর্কে কী বলে দেখুন">See what our satisfied customers say about us</p>
+        </div>
+    </section>
+
+    <main class="py-20">
+        <div class="container mx-auto px-4">
+            <!-- Overall Rating -->
+            <div class="text-center mb-16">
+                <div class="text-6xl font-black text-amber-500 mb-2">4.9</div>
+                <div class="text-amber-500 text-2xl mb-2">★★★★★</div>
+                <p class="text-slate-600" data-en="Based on 120+ client reviews" data-bn="১২০+ ক্লায়েন্ট রিভিউয়ির ভিত্তিতে">Based on 120+ client reviews</p>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card p-8">
+                    <div class="flex items-center gap-1 text-amber-500 mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6" data-en="&quot;Medina Metal did an amazing job on our home grill. The design is beautiful and the quality is outstanding. Highly recommended!&quot;" data-bn="&quot;আমাদের বাড়ির গ্রিলের কাজটি মেদিনা মেটাল চমৎকার করেছে। ডিজাইনটি সুন্দর এবং মানটি অসাধারণ। দৃঢ়ভাবে সুপারিশ করছি!&quot;">"Medina Metal did an amazing job on our home grill. The design is beautiful and the quality is outstanding. Highly recommended!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold">R</div>
+                        <div>
+                            <h4 class="font-bold" data-en="Rahim Khan" data-bn="রহিম খান">Rahim Khan</h4>
+                            <p class="text-slate-500 text-sm" data-en="Homeowner, Rangpur" data-bn="গৃহকর্তা, রংপুর">Homeowner, Rangpur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card p-8">
+                    <div class="flex items-center gap-1 text-amber-500 mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6" data-en="&quot;We ordered steel furniture for our office. Great quality, on-time delivery, and very professional service.&quot;" data-bn="&quot;আমরা আমাদের অফিসের জন্য স্টিল ফার্নিচার অর্ডার করেছিলাম। দারুণ মান, সময়মতো ডেলিভারি এবং খুব পেশাদার সেবা।&quot;">"We ordered steel furniture for our office. Great quality, on-time delivery, and very professional service."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold">S</div>
+                        <div>
+                            <h4 class="font-bold" data-en="Sumona Akter" data-bn="সুমনা আক্তার">Sumona Akter</h4>
+                            <p class="text-slate-500 text-sm" data-en="Business Owner, Rangpur" data-bn="ব্যবসায়ী, রংপুর">Business Owner, Rangpur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card p-8">
+                    <div class="flex items-center gap-1 text-amber-500 mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6" data-en="&quot;The rolling shutter installation was quick and hassle-free. Works smoothly and looks great. Thank you Medina Metal!&quot;" data-bn="&quot;রোলিং শাটার ইনস্টলেশনটি দ্রুত এবং ঝামেলামুক্ত ছিল। মসৃণভাবে কাজ করে এবং দেখতে চমৎকার। ধন্যবাদ মেদিনা মেটাল!&quot;">"The rolling shutter installation was quick and hassle-free. Works smoothly and looks great. Thank you Medina Metal!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold">K</div>
+                        <div>
+                            <h4 class="font-bold" data-en="Karim Uddin" data-bn="করিম উদ্দিন">Karim Uddin</h4>
+                            <p class="text-slate-500 text-sm" data-en="Shop Owner, Rangpur" data-bn="দোকান মালিক, রংপুর">Shop Owner, Rangpur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card p-8">
+                    <div class="flex items-center gap-1 text-amber-500 mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6" data-en="&quot;Excellent stair railing work! The design is modern and the craftsmanship is top-notch. Very happy with the result.&quot;" data-bn="&quot;অসাধারণ সিঁড়ির রেলিং কাজ! ডিজাইনটি আধুনিক এবং কারুকাজটি সেরা মানের। ফলাফলে খুব সন্তুষ্ট।&quot;">"Excellent stair railing work! The design is modern and the craftsmanship is top-notch. Very happy with the result."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold">F</div>
+                        <div>
+                            <h4 class="font-bold" data-en="Fatema Begum" data-bn="ফাতেমা বেগম">Fatema Begum</h4>
+                            <p class="text-slate-500 text-sm" data-en="Housewife, Rangpur" data-bn="গৃহিণী, রংপুর">Housewife, Rangpur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="testimonial-card p-8">
+                    <div class="flex items-center gap-1 text-amber-500 mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6" data-en="&quot;We got agricultural tools made for our farm. Durable, reliable, and fairly priced. Will order again!&quot;" data-bn="&quot;আমরা আমাদের খামারের জন্য কৃষি সরঞ্জাম তৈরি করিয়েছিলাম। টেকসই, নির্ভরযোগ্য এবং ন্যায্য মূল্য। আবার অর্ডার করব!&quot;">"We got agricultural tools made for our farm. Durable, reliable, and fairly priced. Will order again!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold">A</div>
+                        <div>
+                            <h4 class="font-bold" data-en="Abdul Jabbar" data-bn="আব্দুল জব্বার">Abdul Jabbar</h4>
+                            <p class="text-slate-500 text-sm" data-en="Farmer, Rangpur" data-bn="কৃষক, রংপুর">Farmer, Rangpur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 -->
+                <div class="testimonial-card p-8">
+                    <div class="flex items-center gap-1 text-amber-500 mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6" data-en="&quot;Custom fabrication work exceeded our expectations. They brought our vision to life perfectly. Highly professional team.&quot;" data-bn="&quot;কাস্টম ফ্যাব্রিকেশন কাজটি আমাদের প্রত্যাশার চেয়েও ভাল হয়েছে। তারা আমাদের ভিশনটি নিখুঁতভাবে বাস্তবায়ন করেছে। খুব পেশাদার টিম।&quot;">"Custom fabrication work exceeded our expectations. They brought our vision to life perfectly. Highly professional team."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold">M</div>
+                        <div>
+                            <h4 class="font-bold" data-en="Mahbub Alam" data-bn="মহবুব আলম">Mahbub Alam</h4>
+                            <p class="text-slate-500 text-sm" data-en="Engineer, Rangpur" data-bn="ইঞ্জিনিয়ার, রংপুর">Engineer, Rangpur</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="text-center bg-amber-50 rounded-2xl p-12">
+                <h2 class="text-3xl font-black mb-4" data-en="Ready to Be Our Next Success Story?" data-bn="আপনি কি হতে চান আমাদের পরবর্তী সাফল্যের গল্প?">Ready to Be Our Next Success Story?</h2>
+                <p class="text-slate-600 mb-8 max-w-2xl mx-auto" data-en="Join hundreds of satisfied customers. Get your free quote today!" data-bn="শত শত সন্তুষ্ট কাস্টমারের সাথে যোগ দিন। আজই আপনার ফ্রি কোট নিন!">Join hundreds of satisfied customers. Get your free quote today!</p>
+                <a href="quote.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-10 py-4 rounded-xl text-lg transition-all hover:shadow-xl">
+                    <span data-en="Get Free Quote" data-bn="ফ্রি কোট পান">Get Free Quote</span>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white border-t border-slate-800">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-600 rounded-xl flex items-center justify-center">
+                            <span class="text-white font-black text-2xl">M</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-black" data-en="MEDINA METAL" data-bn="মেদিনা মেটাল">MEDINA METAL</h3>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm" data-en="Premium metal fabrication services in Rangpur, Bangladesh." data-bn="রংপুর, বাংলাদেশে প্রিমিয়াম মেটাল ফ্যাব্রিকেশন সেবা।">Premium metal fabrication services in Rangpur, Bangladesh.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Quick Links" data-bn="দ্রুত লিংক">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Home" data-bn="হোম">Home</a></li>
+                        <li><a href="services.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Services" data-bn="সেবাসমূহ">Services</a></li>
+                        <li><a href="portfolio.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a></li>
+                        <li><a href="testimonials.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Reviews" data-bn="রিভিউ">Reviews</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Contact Info" data-bn="যোগাযোগের তথ্য">Contact Info</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start gap-3"><svg class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg><a href="tel:+8801712345678" class="hover:text-amber-400 transition-colors">+880 1712 345 678</a></li>
+                        <li class="flex items-start gap-3"><svg class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg><span data-en="Rangpur, Bangladesh" data-bn="রংপুর, বাংলাদেশ">Rangpur, Bangladesh</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Get In Touch" data-bn="যোগাযোগ করুন">Get In Touch</h4>
+                    <a href="quote.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-3 rounded-lg transition-colors" data-en="Get Free Quote" data-bn="ফ্রি কোট পান">Get Free Quote</a>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 mt-12 pt-8 text-center text-slate-400 text-sm">
+                <p data-en="&copy; 2026 Medina Metal Workshop. All rights reserved." data-bn="&copy; ২০২৬ মেদিনা মেটাল ওয়ার্কশপ। সর্বস্বত্ব সংরক্ষিত।">&copy; 2026 Medina Metal Workshop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/8801712345678" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-all hover:scale-110">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.97 4.47-9.97 9.97 0 1.76.47 3.45 1.35 4.94L2 22l5.2-1.36c1.43.78 3.05 1.22 4.74 1.22h.01c5.5 0 9.97-4.47 9.97-9.97S17.54 2 12.04 2zm0 1.8c4.42 0 8.17 3.75 8.17 8.17s-3.75 8.17-8.17 8.17c-1.42 0-2.82-.38-4.03-1.1l-2.89.76.77-2.82c-.72-1.1-1.13-2.39-1.13-3.74 0-4.42 3.75-8.17 8.17-8.17h.08zm-2.58 5.12c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm-5.16 3.2c-.89 0-1.74.24-2.47.66l-.5.3-1.82.48.48-1.82.3-.5c-.42-.73-.66-1.58-.66-2.47 0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5zm0 1.8c3.1 0 5.62-2.52 5.62-5.62S15.1 5.58 12 5.58 6.38 8.1 6.38 11c0 1.05.29 2.05.8 2.9l-.5 1.9 1.9-.5c.85.51 1.85.8 2.9.8h.42z"/></svg>
+    </a>
+
+    <a href="tel:+8801712345678" class="fixed bottom-6 left-6 z-50 bg-blue-600 text-white p-4 rounded-full shadow-2xl hover:bg-blue-700 transition-all hover:scale-110 md:hidden">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

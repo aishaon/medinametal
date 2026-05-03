@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" class="lang-en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Medina Metal Workshop | Metal Fabrication Rangpur</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-slate-900">
+    <!-- Top Bar -->
+    <div class="bg-slate-900 text-white py-2 px-4 text-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <a href="tel:+8801712345678" class="hover:text-amber-400 transition-colors flex items-center gap-1">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg>
+                    <span data-en="+880 1712 345 678" data-bn="+880 1712 345 678">+880 1712 345 678</span>
+                </a>
+            </div>
+            <button id="lang-toggle" class="px-3 py-1 bg-amber-500 text-slate-900 rounded font-semibold text-xs hover:bg-amber-400 transition-colors">
+                <span data-en="বাংলা" data-bn="EN">বাংলা</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-600 rounded-xl flex items-center justify-center shadow-lg">
+                        <span class="text-white font-black text-2xl">M</span>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-black text-slate-900 leading-none" data-en="MEDINA METAL" data-bn="মেদিনা মেটাল">MEDINA METAL</h1>
+                        <p class="text-xs text-slate-500 font-medium tracking-wider" data-en="WORKSHOP & FABRICATION" data-bn="ওয়ার্কশপ ও ফ্যাব্রিকেশন">WORKSHOP & FABRICATION</p>
+                    </div>
+                </a>
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="index.html" class="nav-link" data-en="Home" data-bn="হোম">Home</a>
+                    <a href="services.html" class="nav-link" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+                    <a href="portfolio.html" class="nav-link" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a>
+                    <a href="testimonials.html" class="nav-link" data-en="Reviews" data-bn="রিভিউ">Reviews</a>
+                    <a href="about.html" class="nav-link" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
+                    <a href="faq.html" class="nav-link" data-en="FAQ" data-bn="জিজ্ঞাসা">FAQ</a>
+                    <a href="contact.html" class="nav-link active" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+                    <a href="quote.html" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-3 rounded-lg font-bold transition-colors" data-en="Get Quote" data-bn="কোট পান">Get Quote</a>
+                </nav>
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-900">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4">
+            <nav class="flex flex-col gap-3">
+                <a href="index.html" class="py-2 font-semibold text-slate-700" data-en="Home" data-bn="হোম">Home</a>
+                <a href="services.html" class="py-2 font-semibold text-slate-700" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+                <a href="portfolio.html" class="py-2 font-semibold text-slate-700" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a>
+                <a href="testimonials.html" class="py-2 font-semibold text-slate-700" data-en="Reviews" data-bn="রিভিউ">Reviews</a>
+                <a href="about.html" class="py-2 font-semibold text-slate-700" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
+                <a href="faq.html" class="py-2 font-semibold text-slate-700" data-en="FAQ" data-bn="জিজ্ঞাসা">FAQ</a>
+                <a href="contact.html" class="py-2 font-semibold text-amber-600" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+                <a href="quote.html" class="bg-amber-500 text-white text-center py-3 rounded-lg font-bold mt-2" data-en="Get Free Quote" data-bn="ফ্রি কোট পান">Get Free Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-4" data-en="Contact Us" data-bn="যোগাযোগ করুন">Contact Us</h1>
+            <p class="text-xl text-slate-300 max-w-2xl mx-auto" data-en="Get in touch with our team today" data-bn="আজই আমাদের টিমের সাথে যোগাযোগ করুন">Get in touch with our team today</p>
+        </div>
+    </section>
+
+    <main class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Contact Info -->
+                <div>
+                    <h2 class="text-3xl font-black mb-8" data-en="Get In Touch" data-bn="যোগাযোগ করুন">Get In Touch</h2>
+                    
+                    <div class="space-y-8">
+                        <div class="flex gap-4">
+                            <div class="w-14 h-14 bg-amber-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-7 h-7 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1" data-en="Phone" data-bn="ফোন">Phone</h3>
+                                <a href="tel:+8801712345678" class="text-slate-600 hover:text-amber-600 transition-colors text-lg">+880 1712 345 678</a>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-14 h-14 bg-amber-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-7 h-7 text-amber-600" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.97 4.47-9.97 9.97 0 1.76.47 3.45 1.35 4.94L2 22l5.2-1.36c1.43.78 3.05 1.22 4.74 1.22h.01c5.5 0 9.97-4.47 9.97-9.97S17.54 2 12.04 2zm0 1.8c4.42 0 8.17 3.75 8.17 8.17s-3.75 8.17-8.17 8.17c-1.42 0-2.82-.38-4.03-1.1l-2.89.76.77-2.82c-.72-1.1-1.13-2.39-1.13-3.74 0-4.42 3.75-8.17 8.17-8.17h.08zm-2.58 5.12c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm-5.16 3.2c-.89 0-1.74.24-2.47.66l-.5.3-1.82.48.48-1.82.3-.5c-.42-.73-.66-1.58-.66-2.47 0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5zm0 1.8c3.1 0 5.62-2.52 5.62-5.62S15.1 5.58 12 5.58 6.38 8.1 6.38 11c0 1.05.29 2.05.8 2.9l-.5 1.9 1.9-.5c.85.51 1.85.8 2.9.8h.42z"/></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1" data-en="WhatsApp" data-bn="হোয়াটসঅ্যাপ">WhatsApp</h3>
+                                <a href="https://wa.me/8801712345678" target="_blank" class="text-slate-600 hover:text-amber-600 transition-colors text-lg">+880 1712 345 678</a>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-14 h-14 bg-amber-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-7 h-7 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1" data-en="Location" data-bn="অবস্থান">Location</h3>
+                                <p class="text-slate-600" data-en="Rangpur, Bangladesh" data-bn="রংপুর, বাংলাদেশ">Rangpur, Bangladesh</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-14 h-14 bg-amber-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-7 h-7 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1" data-en="Working Hours" data-bn="কাজের সময়">Working Hours</h3>
+                                <p class="text-slate-600" data-en="Sat - Thu: 9:00 AM - 8:00 PM<br>Friday: 2:00 PM - 8:00 PM" data-bn="শনি - বৃহঃ: সকাল ৯:০০ - রাত ৮:০০<br>শুক্র: বিকাল ২:০০ - রাত ৮:০০">Sat - Thu: 9:00 AM - 8:00 PM<br>Friday: 2:00 PM - 8:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Action Buttons -->
+                    <div class="flex flex-wrap gap-4 mt-10">
+                        <a href="tel:+8801712345678" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-8 py-3 rounded-lg transition-colors flex items-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg>
+                            <span data-en="Call Now" data-bn="এখন কল করুন">Call Now</span>
+                        </a>
+                        <a href="https://wa.me/8801712345678" target="_blank" class="bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-3 rounded-lg transition-colors flex items-center gap-2">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.97 4.47-9.97 9.97 0 1.76.47 3.45 1.35 4.94L2 22l5.2-1.36c1.43.78 3.05 1.22 4.74 1.22h.01c5.5 0 9.97-4.47 9.97-9.97S17.54 2 12.04 2zm0 1.8c4.42 0 8.17 3.75 8.17 8.17s-3.75 8.17-8.17 8.17c-1.42 0-2.82-.38-4.03-1.1l-2.89.76.77-2.82c-.72-1.1-1.13-2.39-1.13-3.74 0-4.42 3.75-8.17 8.17-8.17h.08zm-2.58 5.12c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm-5.16 3.2c-.89 0-1.74.24-2.47.66l-.5.3-1.82.48.48-1.82.3-.5c-.42-.73-.66-1.58-.66-2.47 0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5zm0 1.8c3.1 0 5.62-2.52 5.62-5.62S15.1 5.58 12 5.58 6.38 8.1 6.38 11c0 1.05.29 2.05.8 2.9l-.5 1.9 1.9-.5c.85.51 1.85.8 2.9.8h.42z"/></svg>
+                            <span data-en="WhatsApp" data-bn="হোয়াটসঅ্যাপ">WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div>
+                    <h2 class="text-3xl font-black mb-8" data-en="Send Message" data-bn="বার্তা পাঠান">Send Message</h2>
+                    <form id="contact-form" class="bg-slate-50 p-8 rounded-2xl shadow-lg">
+                        <div class="mb-6">
+                            <label for="contact-name" class="block text-sm font-semibold text-slate-700 mb-2" data-en="Your Name" data-bn="আপনার নাম">Your Name</label>
+                            <input type="text" id="contact-name" name="name" required class="w-full bg-white border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-amber-500">
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="contact-phone" class="block text-sm font-semibold text-slate-700 mb-2" data-en="Phone Number" data-bn="ফোন নম্বর">Phone Number</label>
+                                <input type="tel" id="contact-phone" name="phone" required class="w-full bg-white border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-amber-500">
+                            </div>
+                            <div>
+                                <label for="contact-email" class="block text-sm font-semibold text-slate-700 mb-2" data-en="Email (Optional)" data-bn="ইমেইল (ঐচ্ছিক)">Email (Optional)</label>
+                                <input type="email" id="contact-email" name="email" class="w-full bg-white border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-amber-500">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label for="contact-subject" class="block text-sm font-semibold text-slate-700 mb-2" data-en="Subject" data-bn="বিষয়">Subject</label>
+                            <select id="contact-subject" name="subject" required class="w-full bg-white border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-amber-500">
+                                <option value="" data-en="Select a subject" data-bn="একটি বিষয় নির্বাচন করুন">Select a subject</option>
+                                <option value="General Inquiry" data-en="General Inquiry" data-bn="সাধারণ অনুসন্ধান">General Inquiry</option>
+                                <option value="Quote Request" data-en="Quote Request" data-bn="কোট অনুরোধ">Quote Request</option>
+                                <option value="Service Information" data-en="Service Information" data-bn="সেবা তথ্য">Service Information</option>
+                                <option value="Other" data-en="Other" data-bn="অন্যান্য">Other</option>
+                            </select>
+                        </div>
+                        <div class="mb-8">
+                            <label for="contact-message" class="block text-sm font-semibold text-slate-700 mb-2" data-en="Your Message" data-bn="আপনার বার্তা">Your Message</label>
+                            <textarea id="contact-message" name="message" rows="5" required class="w-full bg-white border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-amber-500" data-en-placeholder="Type your message here..." data-bn-placeholder="এখানে আপনার বার্তা লিখুন..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold py-4 rounded-lg text-lg transition-colors" data-en="Send Message" data-bn="বার্তা পাঠান">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="mt-20">
+                <h2 class="text-3xl font-black mb-8 text-center" data-en="Find Us on Map" data-bn="মানচিত্রে আমাদের খুঁজুন">Find Us on Map</h2>
+                <div class="map-container h-96 shadow-xl">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d144958.123456789!2d89.201234567!3d25.745678901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fab0b2b2b2b2b3%3A0x1234567890abcdef!2sRangpur%2C%20Bangladesh!5e0!3m2!1sen!2sbd!4v1234567890123!5m2!1sen!2sbd" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white border-t border-slate-800">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-600 rounded-xl flex items-center justify-center">
+                            <span class="text-white font-black text-2xl">M</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-black" data-en="MEDINA METAL" data-bn="মেদিনা মেটাল">MEDINA METAL</h3>
+                        </div>
+                    </div>
+                    <p class="text-slate-400" data-en="Premium metal fabrication services in Rangpur, Bangladesh." data-bn="রংপুর, বাংলাদেশে প্রিমিয়াম মেটাল ফ্যাব্রিকেশন সেবা।">Premium metal fabrication services in Rangpur, Bangladesh.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Quick Links" data-bn="দ্রুত লিংক">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Home" data-bn="হোম">Home</a></li>
+                        <li><a href="services.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Services" data-bn="সেবাসমূহ">Services</a></li>
+                        <li><a href="portfolio.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a></li>
+                        <li><a href="about.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="About Us" data-bn="আমাদের সম্পর্কে">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Contact Info" data-bn="যোগাযোগের তথ্য">Contact Info</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start gap-3"><svg class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg><a href="tel:+8801712345678" class="hover:text-amber-400 transition-colors">+880 1712 345 678</a></li>
+                        <li class="flex items-start gap-3"><svg class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg><span data-en="Rangpur, Bangladesh" data-bn="রংপুর, বাংলাদেশ">Rangpur, Bangladesh</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Get In Touch" data-bn="যোগাযোগ করুন">Get In Touch</h4>
+                    <a href="quote.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-3 rounded-lg transition-colors" data-en="Get Free Quote" data-bn="ফ্রি কোট পান">Get Free Quote</a>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 mt-12 pt-8 text-center text-slate-400 text-sm">
+                <p data-en="&copy; 2026 Medina Metal Workshop. All rights reserved." data-bn="&copy; ২০২৬ মেদিনা মেটাল ওয়ার্কশপ। সর্বস্বত্ব সংরক্ষিত।">&copy; 2026 Medina Metal Workshop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/8801712345678" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-all hover:scale-110">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.97 4.47-9.97 9.97 0 1.76.47 3.45 1.35 4.94L2 22l5.2-1.36c1.43.78 3.05 1.22 4.74 1.22h.01c5.5 0 9.97-4.47 9.97-9.97S17.54 2 12.04 2zm0 1.8c4.42 0 8.17 3.75 8.17 8.17s-3.75 8.17-8.17 8.17c-1.42 0-2.82-.38-4.03-1.1l-2.89.76.77-2.82c-.72-1.1-1.13-2.39-1.13-3.74 0-4.42 3.75-8.17 8.17-8.17h.08zm-2.58 5.12c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm-5.16 3.2c-.89 0-1.74.24-2.47.66l-.5.3-1.82.48.48-1.82.3-.5c-.42-.73-.66-1.58-.66-2.47 0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5zm0 1.8c3.1 0 5.62-2.52 5.62-5.62S15.1 5.58 12 5.58 6.38 8.1 6.38 11c0 1.05.29 2.05.8 2.9l-.5 1.9 1.9-.5c.85.51 1.85.8 2.9.8h.42z"/></svg>
+    </a>
+
+    <a href="tel:+8801712345678" class="fixed bottom-6 left-6 z-50 bg-blue-600 text-white p-4 rounded-full shadow-2xl hover:bg-blue-700 transition-all hover:scale-110 md:hidden">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

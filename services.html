@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" class="lang-en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Medina Metal Workshop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-slate-900">
+    <!-- Top Bar -->
+    <div class="bg-slate-900 text-white py-2 px-4 text-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <a href="tel:+8801712345678" class="hover:text-amber-400 transition-colors flex items-center gap-1">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg>
+                    <span data-en="+880 1712 345 678" data-bn="+880 1712 345 678">+880 1712 345 678</span>
+                </a>
+            </div>
+            <button id="lang-toggle" class="px-3 py-1 bg-amber-500 text-slate-900 rounded font-semibold text-xs hover:bg-amber-400 transition-colors">
+                <span data-en="বাংলা" data-bn="EN">বাংলা</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-600 rounded-xl flex items-center justify-center shadow-lg">
+                        <span class="text-white font-black text-2xl">M</span>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-black text-slate-900 leading-none" data-en="MEDINA METAL" data-bn="মেদিনা মেটাল">MEDINA METAL</h1>
+                        <p class="text-xs text-slate-500 font-medium tracking-wider" data-en="WORKSHOP & FABRICATION" data-bn="ওয়ার্কশপ ও ফ্যাব্রিকেশন">WORKSHOP & FABRICATION</p>
+                    </div>
+                </a>
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="index.html" class="nav-link" data-en="Home" data-bn="হোম">Home</a>
+                    <a href="services.html" class="nav-link active" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+                    <a href="portfolio.html" class="nav-link" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a>
+                    <a href="testimonials.html" class="nav-link" data-en="Reviews" data-bn="রিভিউ">Reviews</a>
+                    <a href="about.html" class="nav-link" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
+                    <a href="faq.html" class="nav-link" data-en="FAQ" data-bn="জিজ্ঞাসা">FAQ</a>
+                    <a href="contact.html" class="nav-link" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+                    <a href="quote.html" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-3 rounded-lg font-bold transition-colors" data-en="Get Quote" data-bn="কোট পান">Get Quote</a>
+                </nav>
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-900">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4">
+            <nav class="flex flex-col gap-3">
+                <a href="index.html" class="py-2 font-semibold text-slate-700" data-en="Home" data-bn="হোম">Home</a>
+                <a href="services.html" class="py-2 font-semibold text-amber-600" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+                <a href="portfolio.html" class="py-2 font-semibold text-slate-700" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a>
+                <a href="testimonials.html" class="py-2 font-semibold text-slate-700" data-en="Reviews" data-bn="রিভিউ">Reviews</a>
+                <a href="about.html" class="py-2 font-semibold text-slate-700" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
+                <a href="faq.html" class="py-2 font-semibold text-slate-700" data-en="FAQ" data-bn="জিজ্ঞাসা">FAQ</a>
+                <a href="contact.html" class="py-2 font-semibold text-slate-700" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+                <a href="quote.html" class="bg-amber-500 text-white text-center py-3 rounded-lg font-bold mt-2" data-en="Get Free Quote" data-bn="ফ্রি কোট পান">Get Free Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-4" data-en="Our Services" data-bn="আমাদের সেবাসমূহ">Our Services</h1>
+            <p class="text-xl text-slate-300 max-w-2xl mx-auto" data-en="Comprehensive metal fabrication solutions for every need" data-bn="প্রতিটি চাহিদার জন্য ব্যাপক মেটাল ফ্যাব্রিকেশন সমাধান">Comprehensive metal fabrication solutions for every need</p>
+        </div>
+    </section>
+
+    <main class="py-20">
+        <div class="container mx-auto px-4">
+            <!-- Service 1 -->
+            <section class="mb-20 flex flex-col lg:flex-row gap-12 lg:items-stretch">
+                <div class="lg:w-1/2 flex">
+                    <div class="section-img-wrap w-full">
+                        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Grill & Gate" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="w-16 h-16 bg-amber-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-black mb-4" data-en="Grill & Gate" data-bn="গ্রিল ও গেট">Grill & Gate</h2>
+                    <p class="text-slate-600 mb-6" data-en="We design and fabricate custom security grills and entrance gates for both residential and commercial properties. Each piece is crafted with precision using high-grade steel to ensure durability and aesthetic appeal." data-bn="আমরা আবাসিক ও বাণিজ্যিক উভয় সম্পত্তির জন্য কাস্টম সিকিউরিটি গ্রিল এবং প্রবেশদ্বার গেট ডিজাইন ও নির্মাণ করি। প্রতিটি পণ্য উচ্চমানের ইস্পাত ব্যবহার করে সুনিপুণভাবে তৈরি করা হয় যাতে স্থায়িত্ব এবং নান্দনিক আবেদন নিশ্চিত হয়।">We design and fabricate custom security grills and entrance gates for both residential and commercial properties.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Custom designs available" data-bn="কাস্টম ডিজাইন উপলব্ধ">Custom designs available</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="High-grade steel materials" data-bn="উচ্চমানের ইস্পাতের উপকরণ">High-grade steel materials</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Professional installation" data-bn="পেশাদার ইনস্টলেশন">Professional installation</span></li>
+                    </ul>
+                    <a href="quote.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-3 rounded-lg transition-colors" data-en="Get Quote" data-bn="কোট পান">Get Quote</a>
+                </div>
+            </section>
+
+            <!-- Service 2 -->
+            <section class="mb-20 flex flex-col lg:flex-row-reverse gap-12 lg:items-stretch">
+                <div class="lg:w-1/2 flex">
+                    <div class="section-img-wrap w-full">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Steel Furniture" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="w-16 h-16 bg-amber-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-black mb-4" data-en="Steel Furniture" data-bn="স্টিল ফার্নিচার">Steel Furniture</h2>
+                    <p class="text-slate-600 mb-6" data-en="From office desks to industrial workbenches, we create durable steel furniture that stands the test of time. Our furniture combines functionality with modern design aesthetics." data-bn="অফিসের ডেস্ক থেকে শিল্পক্রমের ওয়ার্কবেঞ্চ পর্যন্ত, আমরা সময়ের পরীক্ষায় টিকে থাকা টেকসই স্টিল ফার্নিচার তৈরি করি। আমাদের ফার্নিচার কার্যকারিতার সাথে আধুনিক ডিজাইনের নান্দনিকতা একত্রিত করে।">From office desks to industrial workbenches, we create durable steel furniture.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Custom designs for any space" data-bn="যেকোনো স্থানের জন্য কাস্টম ডিজাইন">Custom designs for any space</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Durable & rust-resistant" data-bn="টেকসই এবং মরিচা প্রতিরোধী">Durable & rust-resistant</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Modern & classic styles" data-bn="আধুনিক ও ক্লাসিক শৈলী">Modern & classic styles</span></li>
+                    </ul>
+                    <a href="quote.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-3 rounded-lg transition-colors" data-en="Get Quote" data-bn="কোট পান">Get Quote</a>
+                </div>
+            </section>
+
+            <!-- Service 3 -->
+            <section class="mb-20 flex flex-col lg:flex-row gap-12 lg:items-stretch">
+                <div class="lg:w-1/2 flex">
+                    <div class="section-img-wrap w-full">
+                        <img src="https://images.unsplash.com/photo-1565193567739-56446c747512?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Rolling Shutter" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="w-16 h-16 bg-amber-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-black mb-4" data-en="Rolling Shutter" data-bn="রোলিং শাটার">Rolling Shutter</h2>
+                    <p class="text-slate-600 mb-6" data-en="We install manual and automatic rolling shutters for shops, warehouses, and commercial spaces. Our shutters provide security while maintaining ease of operation." data-bn="আমরা দোকান, গুদাম এবং বাণিজ্যিক স্থানের জন্য ম্যানুয়াল এবং অটোমেটিক রোলিং শাটার ইনস্টল করি। আমাদের শাটারগুলি নিরাপত্তা প্রদান করে এবং সহজ পরিচালনা বজায় রাখে।">We install manual and automatic rolling shutters for shops, warehouses, and commercial spaces.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Manual & automatic options" data-bn="ম্যানুয়াল ও অটোমেটিক অপশন">Manual & automatic options</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Heavy-duty materials" data-bn="ভারী-ডিউটি উপকরণ">Heavy-duty materials</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Quick installation" data-bn="দ্রুত ইনস্টলেশন">Quick installation</span></li>
+                    </ul>
+                    <a href="quote.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-3 rounded-lg transition-colors" data-en="Get Quote" data-bn="কোট পান">Get Quote</a>
+                </div>
+            </section>
+
+            <!-- Service 4 -->
+            <section class="mb-20 flex flex-col lg:flex-row-reverse gap-12 lg:items-stretch">
+                <div class="lg:w-1/2 flex">
+                    <div class="section-img-wrap w-full">
+                        <img src="https://images.unsplash.com/photo-1587578932405-7c740a7643d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Stair Railings" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="w-16 h-16 bg-amber-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-black mb-4" data-en="Stair Railings" data-bn="সিঁড়ির রেলিং">Stair Railings</h2>
+                    <p class="text-slate-600 mb-6" data-en="Elegant and sturdy stair railings for both indoor and outdoor use. We offer a variety of designs from modern minimalist to ornate traditional styles." data-bn="অভ্যন্তরীণ এবং বাইরের উভয় ব্যবহারের জন্য ব্যতিক্রমী এবং মজবুত সিঁড়ির রেলিং। আমরা আধুনিক মিনিমালিস্ট থেকে কারুকার্যময় ঐতিহ্যবাহী শৈলী পর্যন্ত বিভিন্ন ডিজাইন অফার করি।">Elegant and sturdy stair railings for both indoor and outdoor use.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Indoor & outdoor options" data-bn="অভ্যন্তরীণ ও বাইরের অপশন">Indoor & outdoor options</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Modern & traditional designs" data-bn="আধুনিক ও ঐতিহ্যবাহী ডিজাইন">Modern & traditional designs</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Safety compliant" data-bn="নিরাপত্তা সম্মতিযুক্ত">Safety compliant</span></li>
+                    </ul>
+                    <a href="quote.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-3 rounded-lg transition-colors" data-en="Get Quote" data-bn="কোট পান">Get Quote</a>
+                </div>
+            </section>
+
+            <!-- Service 5 -->
+            <section class="mb-20 flex flex-col lg:flex-row gap-12 lg:items-stretch">
+                <div class="lg:w-1/2 flex">
+                    <div class="section-img-wrap w-full">
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Custom Fabrication" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="w-16 h-16 bg-amber-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-black mb-4" data-en="Custom Fabrication" data-bn="কাস্টম ফ্যাব্রিকেশন">Custom Fabrication</h2>
+                    <p class="text-slate-600 mb-6" data-en="Have a unique project in mind? We specialize in custom metal fabrication tailored to your exact specifications. Bring us your vision, and we'll bring it to life." data-bn="আপনার কি একটি অনন্য প্রকল্প মাথায় আছে? আমরা আপনার সুনির্দিষ্ট স্পেসিফিকেশন অনুযায়ী কাস্টম মেটাল ফ্যাব্রিকেশনে বিশেষজ্ঞ। আমাদের আপনার ভিশন নিয়ে আসুন, আমরা সেটি বাস্তবে রূপ দেব।">Have a unique project in mind? We specialize in custom metal fabrication.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Any design possible" data-bn="যেকোনো ডিজাইন সম্ভব">Any design possible</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Precision craftsmanship" data-bn="নিখুঁত কারুকাজ">Precision craftsmanship</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Consultation included" data-bn="পরামর্শ অন্তর্ভুক্ত">Consultation included</span></li>
+                    </ul>
+                    <a href="quote.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-3 rounded-lg transition-colors" data-en="Get Quote" data-bn="কোট পান">Get Quote</a>
+                </div>
+            </section>
+
+            <!-- Service 6 -->
+            <section class="flex flex-col lg:flex-row-reverse gap-12 lg:items-stretch">
+                <div class="lg:w-1/2 flex">
+                    <div class="section-img-wrap w-full">
+                        <img src="https://images.unsplash.com/photo-1616711261606-b28e7480a4a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Agricultural Tools" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="w-16 h-16 bg-amber-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 100 4 2 2 0 000-4z"/></svg>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-black mb-4" data-en="Agricultural Tools" data-bn="কৃষি সরঞ্জাম">Agricultural Tools</h2>
+                    <p class="text-slate-600 mb-6" data-en="We manufacture durable light engineering and agricultural tools for modern farming. Our tools are designed to withstand heavy use while providing reliable performance in the field." data-bn="আমরা আধুনিক কৃষির জন্য টেকসই লাইট ইঞ্জিনিয়ারিং এবং কৃষি সরঞ্জাম তৈরি করি। আমাদের সরঞ্জামগুলি ভারী ব্যবহার সহ্য করার জন্য ডিজাইন করা হয়েছে এবং মাঠে নির্ভরযোগ্য কার্যকারিতা প্রদান করে।">We manufacture durable light engineering and agricultural tools for modern farming.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Custom tool design" data-bn="কাস্টম টুল ডিজাইন">Custom tool design</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Heavy-duty & reliable" data-bn="ভারী-ডিউটি ও নির্ভরযোগ্য">Heavy-duty & reliable</span></li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span data-en="Bulk orders welcome" data-bn="বাল্ক অর্ডার স্বাগত">Bulk orders welcome</span></li>
+                    </ul>
+                    <a href="quote.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-3 rounded-lg transition-colors" data-en="Get Quote" data-bn="কোট পান">Get Quote</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white border-t border-slate-800">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-600 rounded-xl flex items-center justify-center">
+                            <span class="text-white font-black text-2xl">M</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-black" data-en="MEDINA METAL" data-bn="মেদিনা মেটাল">MEDINA METAL</h3>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm" data-en="Premium metal fabrication services in Rangpur, Bangladesh." data-bn="রংপুর, বাংলাদেশে প্রিমিয়াম মেটাল ফ্যাব্রিকেশন সেবা।">Premium metal fabrication services in Rangpur, Bangladesh.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Quick Links" data-bn="দ্রুত লিংক">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Home" data-bn="হোম">Home</a></li>
+                        <li><a href="services.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Services" data-bn="সেবাসমূহ">Services</a></li>
+                        <li><a href="portfolio.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Portfolio" data-bn="পোর্টফোলিও">Portfolio</a></li>
+                        <li><a href="testimonials.html" class="text-slate-400 hover:text-amber-400 transition-colors" data-en="Reviews" data-bn="রিভিউ">Reviews</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Contact Info" data-bn="যোগাযোগের তথ্য">Contact Info</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li class="flex items-start gap-3"><svg class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg><a href="tel:+8801712345678" class="hover:text-amber-400 transition-colors">+880 1712 345 678</a></li>
+                        <li class="flex items-start gap-3"><svg class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg><span data-en="Rangpur, Bangladesh" data-bn="রংপুর, বাংলাদেশ">Rangpur, Bangladesh</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6" data-en="Get In Touch" data-bn="যোগাযোগ করুন">Get In Touch</h4>
+                    <a href="quote.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-3 rounded-lg transition-colors" data-en="Get Free Quote" data-bn="ফ্রি কোট পান">Get Free Quote</a>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 mt-12 pt-8 text-center text-slate-400 text-sm">
+                <p data-en="&copy; 2026 Medina Metal Workshop. All rights reserved." data-bn="&copy; ২০২৬ মেদিনা মেটাল ওয়ার্কশপ। সর্বস্বত্ব সংরক্ষিত।">&copy; 2026 Medina Metal Workshop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/8801712345678" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-all hover:scale-110">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.97 4.47-9.97 9.97 0 1.76.47 3.45 1.35 4.94L2 22l5.2-1.36c1.43.78 3.05 1.22 4.74 1.22h.01c5.5 0 9.97-4.47 9.97-9.97S17.54 2 12.04 2zm0 1.8c4.42 0 8.17 3.75 8.17 8.17s-3.75 8.17-8.17 8.17c-1.42 0-2.82-.38-4.03-1.1l-2.89.76.77-2.82c-.72-1.1-1.13-2.39-1.13-3.74 0-4.42 3.75-8.17 8.17-8.17h.08zm-2.58 5.12c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm2.58 0c-.22 0-.43.08-.59.23-.16.16-.25.37-.25.59 0 .22.09.43.25.59.16.16.37.25.59.25.22 0 .43-.09.59-.25.16-.16.25-.37.25-.59 0-.22-.09-.43-.25-.59-.16-.15-.37-.23-.59-.23zm-5.16 3.2c-.89 0-1.74.24-2.47.66l-.5.3-1.82.48.48-1.82.3-.5c-.42-.73-.66-1.58-.66-2.47 0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5zm0 1.8c3.1 0 5.62-2.52 5.62-5.62S15.1 5.58 12 5.58 6.38 8.1 6.38 11c0 1.05.29 2.05.8 2.9l-.5 1.9 1.9-.5c.85.51 1.85.8 2.9.8h.42z"/></svg>
+    </a>
+
+    <a href="tel:+8801712345678" class="fixed bottom-6 left-6 z-50 bg-blue-600 text-white p-4 rounded-full shadow-2xl hover:bg-blue-700 transition-all hover:scale-110 md:hidden">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 .948l.817 4.733a1 1 0 01-.757 1.212l-2.296.547a11.037 11.037 0 005.516 5.516l.547-2.296a1 1 0 011.212-.757l4.733.817a1 1 0 01.948-1V19a2 2 0 01-2 2h-1C9.715 21 3 14.285 3 6V5z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
